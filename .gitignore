@@ -1,0 +1,18 @@
+# VM artifacts
+vms/
+cloud-init/*.iso
+cloud-init/*-user-data.yaml
+cloud-init/*-meta-data.yaml
+
+# Cached images
+images/*.img
+
+# Kubeconfig
+kubeconfig/
+
+# Nix / direnv
+result
+.direnv/
+
+# Misc
+*.log
